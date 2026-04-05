@@ -1,0 +1,113 @@
+# Node modules
+node_modules/
+/node_modules
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+/dist
+/build
+*.tgz
+*.tar.gz
+
+# Large model files - DO NOT UPLOAD
+*.pth
+*.pt
+*.bin
+*.h5
+*.pb
+fruit_model.pth
+fruit_model_checkpoint.pth
+unet_segment_model.pth
+
+# Dataset and images - DO NOT UPLOAD
+archive/
+backend/data/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Cache files
+.pytest_cache/
+.cache/
+*.pyc
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# History files
+mask_report.json
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model files (if backup)
+*.pth.backup
+*.pth.old
+
+# Frontend
+coverage/
+.next/
+out/
